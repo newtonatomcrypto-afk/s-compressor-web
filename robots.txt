@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+# โฟลเดอร์เครื่องมือ/ไฟล์ build ไม่ควรถูกเก็บเข้า index ถ้าเผลออัปโหลดขึ้นไป
+Disallow: /dist/
+Disallow: /tools/
+
+Sitemap: https://www.s-compressor.com/sitemap.xml
