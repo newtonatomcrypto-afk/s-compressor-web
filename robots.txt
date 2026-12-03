@@ -1,4 +1,7 @@
-# รอบพรีวิวบน GitHub Pages — ยังไม่ต้องการให้เสิร์ชเอนจินเก็บ
-# พอผูกโดเมนจริงแล้ว build โดยไม่ใส่ --no-cname จะได้ robots.txt ตัวจริงกลับมา
 User-agent: *
-Disallow: /
+Allow: /
+# โฟลเดอร์เครื่องมือ/ไฟล์ build ไม่ควรถูกเก็บเข้า index ถ้าเผลออัปโหลดขึ้นไป
+Disallow: /dist/
+Disallow: /tools/
+
+Sitemap: https://www.s-compressor.com/sitemap.xml
