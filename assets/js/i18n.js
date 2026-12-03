@@ -225,7 +225,7 @@
     'ชม.': 'h',
 
     /* ---------- หน้าแรก : hero ---------- */
-    'S-COMPRESSOR CO., LTD. | จำหน่ายปั๊มลม แอร์คอมเพรสเซอร์ และอะไหล่':
+    'บริษัท เอส-คอมเพรสเซอร์ จำกัด | จำหน่ายปั๊มลม แอร์คอมเพรสเซอร์ ทุกยี่ห้อ':
       'S-COMPRESSOR CO., LTD. | Air Compressors & Spare Parts Supplier',
     'บริษัท เอส - คอมเพรสเซอร์ จำกัด จำหน่ายปั๊มลม แอร์คอมเพรสเซอร์สำหรับโรงงานทุกชนิด พร้อมอะไหล่แท้ บริการติดตั้ง ซ่อมบำรุง และให้คำปรึกษาระบบลมอัดครบวงจร':
       'S-COMPRESSOR CO., LTD. supplies air compressors for every kind of factory, together with genuine spare parts, installation, maintenance and complete compressed air consulting.',
@@ -298,7 +298,7 @@
     'คือกุญแจสู่ความสำเร็จของท่าน': 'are the key to your success',
 
     /* ---------- หน้าเกี่ยวกับเรา ---------- */
-    'เกี่ยวกับเรา | S-COMPRESSOR CO., LTD.': 'About Us | S-COMPRESSOR CO., LTD.',
+    'เกี่ยวกับเรา | บริษัท เอส-คอมเพรสเซอร์ จำกัด': 'About Us | S-COMPRESSOR CO., LTD.',
     'ประวัติและข้อมูลบริษัท เอส - คอมเพรสเซอร์ จำกัด จดทะเบียน 3 มีนาคม 2553 ทุนจดทะเบียน 5,000,000 บาท ผู้จำหน่ายปั๊มลม แอร์คอมเพรสเซอร์และอะไหล่':
       'Company profile of S-COMPRESSOR CO., LTD. — registered 3 March 2010 with capital of THB 5,000,000, supplying air compressors and spare parts.',
     'เกี่ยวกับ S-COMPRESSOR CO., LTD.': 'About S-COMPRESSOR CO., LTD.',
@@ -457,7 +457,7 @@
       'Send us your site details and our team will reply within 24 business hours.',
 
     /* ---------- หน้าผลงาน ---------- */
-    'ผลงานและภาพบรรยากาศ | S-COMPRESSOR CO., LTD.': 'Gallery | S-COMPRESSOR CO., LTD.',
+    'ผลงานและภาพบรรยากาศ | เอส-คอมเพรสเซอร์': 'Gallery | S-COMPRESSOR CO., LTD.',
     'ภาพผลงานติดตั้งปั๊มลม งานวางระบบท่อลม งานซ่อมบำรุง และคลังอะไหล่ของบริษัท เอส - คอมเพรสเซอร์ จำกัด':
       'Photos of compressor installations, air piping work, maintenance jobs and the spare parts warehouse of S-COMPRESSOR CO., LTD.',
     'ผลงานและภาพบรรยากาศ': 'Our Work',
@@ -704,8 +704,8 @@
     /* ---------- แยกหน้าสินค้า/บริการ (6 ต.ค. 2569) ---------- */
     'สินค้า': 'Products',
     'บริการ': 'Services',
-    'สินค้า | S-COMPRESSOR CO., LTD.': 'Products | S-COMPRESSOR CO., LTD.',
-    'บริการ | S-COMPRESSOR CO., LTD.': 'Services | S-COMPRESSOR CO., LTD.',
+    'สินค้า ปั๊มลม เครื่องทำลมแห้ง | เอส-คอมเพรสเซอร์': 'Products | S-COMPRESSOR CO., LTD.',
+    'บริการติดตั้งซ่อมปั๊มลม | เอส-คอมเพรสเซอร์': 'Services | S-COMPRESSOR CO., LTD.',
     'บริการติดตั้ง ซ่อมบำรุง Overhaul ตรวจเช็คตามระยะ ออกแบบระบบท่อลมและระบบไฟฟ้า ขายและให้เช่าปั๊มลมมือสอง (Stand By) รับประกันเครื่องใหม่ 1 ปี ทีมเซอร์วิส 24 ชั่วโมง โดย บริษัท เอส - คอมเพรสเซอร์ จำกัด สมุทรปราการ': 'Installation, maintenance, overhaul, periodic inspection, air-piping and electrical system design, sale and rental of second-hand stand-by compressors, 1-year warranty on new machines and a 24-hour service team — S-COMPRESSOR CO., LTD., Samut Prakan.',
     'ขายและให้เช่าเครื่องปั๊มลมมือสอง (Stand By)': 'Second-hand & Stand-by Compressors for Sale and Rent',
     'สายการผลิตไม่ต้องหยุด แม้เครื่องหลักเสียกะทันหันหรืออยู่ระหว่าง Overhaul': 'Keep production running even when the main unit fails or is being overhauled',
@@ -847,7 +847,7 @@
     'ปิด': 'Close',
 
     /* ---------- หน้าติดต่อเรา ---------- */
-    'ติดต่อเรา | S-COMPRESSOR CO., LTD.': 'Contact | S-COMPRESSOR CO., LTD.',
+    'ติดต่อเรา | บริษัท เอส-คอมเพรสเซอร์ จำกัด': 'Contact | S-COMPRESSOR CO., LTD.',
     'ติดต่อบริษัท เอส - คอมเพรสเซอร์ จำกัด 95/10 หมู่ที่ 21 ต.บางพลีใหญ่ อ.บางพลี จ.สมุทรปราการ 10540 ขอใบเสนอราคาปั๊มลม อะไหล่ และบริการซ่อมบำรุง':
       'Contact S-COMPRESSOR CO., LTD. at 95/10 Moo 21, Bang Phli Yai, Bang Phli, Samut Prakan 10540 for air compressor, spare part and maintenance quotations.',
     'ข้อมูลการติดต่อ': 'Contact Information',
