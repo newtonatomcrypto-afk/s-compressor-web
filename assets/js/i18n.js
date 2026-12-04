@@ -883,6 +883,11 @@
     'ระบุยี่ห้อ รุ่น ขนาดเครื่อง หรือลักษณะงานที่ต้องการ เพื่อให้เราเสนอราคาได้แม่นยำยิ่งขึ้น':
       'Tell us the brand, model, machine size or type of work so we can quote more accurately.',
     'ส่งข้อความ': 'Send message',
+    'กำลังส่ง…': 'Sending…',
+    'ส่งข้อความไม่สำเร็จ กรุณาลองใหม่อีกครั้ง หรือโทร 02-077-4808 หรือทักไลน์หาเราได้โดยตรง':
+      'Could not send your message. Please try again, or call +66 2 077 4808 or reach us on LINE.',
+    'ขณะนี้ระบบรับข้อความทางเว็บยังไม่เปิดใช้งาน กรุณาโทร 02-077-4808 หรือทักไลน์หาเราได้โดยตรง':
+      'Online messaging is not active yet. Please call +66 2 077 4808 or reach us on LINE.',
     '* ข้อมูลของท่านจะถูกใช้เพื่อการติดต่อกลับเท่านั้น': '* Your details are used only to contact you back.',
     'แผนที่': 'Location Map',
     'นำทาง': 'Get directions',

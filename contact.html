@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=20261203-154555">
+<link rel="stylesheet" href="assets/css/style.css?v=20261204-141849">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -250,8 +250,15 @@
         </header>
 
         <div class="infobox">
-          <form class="form" data-contact-form novalidate>
+          <form class="form" data-contact-form novalidate
+                data-endpoint="https://api.web3forms.com/submit">
+            <input type="hidden" name="access_key" value="PASTE-WEB3FORMS-ACCESS-KEY">
+            <input type="hidden" name="subject" value="ข้อความใหม่จากเว็บไซต์ s-compressor.com">
+            <input type="hidden" name="from_name" value="S-COMPRESSOR website">
+            <input type="checkbox" name="botcheck" class="form__hp" tabindex="-1" autocomplete="off" aria-hidden="true">
             <p class="form__ok">ขอบคุณสำหรับข้อความ เราได้รับข้อมูลของท่านเรียบร้อยแล้ว และจะติดต่อกลับโดยเร็วที่สุด</p>
+            <p class="form__err" data-form-msg="fail" role="alert">ส่งข้อความไม่สำเร็จ กรุณาลองใหม่อีกครั้ง หรือโทร 02-077-4808 หรือทักไลน์หาเราได้โดยตรง</p>
+            <p class="form__err" data-form-msg="offline" role="alert">ขณะนี้ระบบรับข้อความทางเว็บยังไม่เปิดใช้งาน กรุณาโทร 02-077-4808 หรือทักไลน์หาเราได้โดยตรง</p>
 
             <div class="row">
               <div class="field">
@@ -292,7 +299,7 @@
             </div>
 
             <div>
-              <button class="btn btn--primary btn--lg" type="submit">ส่งข้อความ <span class="arw">&rarr;</span></button>
+              <button class="btn btn--primary btn--lg" type="submit"><span class="btn__label">ส่งข้อความ</span><span class="btn__label btn__label--sending">กำลังส่ง…</span> <span class="arw">&rarr;</span></button>
             </div>
             <p class="form__note">* ข้อมูลของท่านจะถูกใช้เพื่อการติดต่อกลับเท่านั้น</p>
           </form>
@@ -456,7 +463,7 @@
   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V6M5 12l7-7 7 7"/></svg>
 </button>
 
-<script src="assets/js/i18n.js?v=20261203-154555"></script>
-<script src="assets/js/main.js?v=20261203-154555"></script>
+<script src="assets/js/i18n.js?v=20261204-141849"></script>
+<script src="assets/js/main.js?v=20261204-141849"></script>
 </body>
 </html>

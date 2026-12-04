@@ -224,18 +224,49 @@
     });
   }
 
-  /* ---------- Contact form (front-end only) ---------- */
+  /* ---------- Contact form (ส่งผ่าน Web3Forms) ---------- */
   var form = $('[data-contact-form]');
   if (form) {
+    var KEY_TODO = 'PASTE-WEB3FORMS-ACCESS-KEY';
+    var sendBtn = $('button[type="submit"]', form);
+
+    var hideMsgs = function () {
+      var o = $('.form__ok', form);
+      if (o) o.classList.remove('is-on');
+      $$('.form__err', form).forEach(function (el) { el.classList.remove('is-on'); });
+    };
+    var showMsg = function (kind) {
+      var el = kind === 'ok' ? $('.form__ok', form) : $('[data-form-msg="' + kind + '"]', form);
+      if (!el) return;
+      el.classList.add('is-on');
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+    var setSending = function (on) {
+      if (!sendBtn) return;
+      if (on) sendBtn.classList.add('is-sending'); else sendBtn.classList.remove('is-sending');
+      sendBtn.disabled = !!on;
+    };
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
+      hideMsgs();
       if (!form.checkValidity()) { form.reportValidity(); return; }
-      var ok = $('.form__ok', form);
-      if (ok) {
-        ok.classList.add('is-on');
-        ok.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-      form.reset();
+
+      var keyEl = form.querySelector('[name="access_key"]');
+      var key = keyEl ? (keyEl.value || '').trim() : '';
+      var url = form.getAttribute('data-endpoint');
+
+      /* ยังไม่ได้ใส่ access key จริง -> ห้ามขึ้นข้อความขอบคุณหลอกลูกค้า */
+      if (!url || !key || key === KEY_TODO || !window.fetch) { showMsg('offline'); return; }
+
+      setSending(true);
+      fetch(url, { method: 'POST', body: new FormData(form) })
+        .then(function (r) { return r.json()['catch'](function () { return {}; }); })
+        .then(function (d) {
+          setSending(false);
+          if (d && d.success) { showMsg('ok'); form.reset(); }
+          else { showMsg('fail'); }
+        })['catch'](function () { setSending(false); showMsg('fail'); });
     });
   }
 

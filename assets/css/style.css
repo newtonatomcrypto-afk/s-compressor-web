@@ -467,6 +467,14 @@ ul{margin:0;padding:0;list-style:none}
 .form__note{font-size:12px;color:var(--muted)}
 .form__ok{display:none;padding:12px 16px;border-radius:var(--radius);background:var(--orange-100);color:var(--orange-600);font-size:13.5px;border:1px solid #FFD9B8}
 .form__ok.is-on{display:block}
+.form__err{display:none;padding:12px 16px;border-radius:var(--radius);background:#FDECEC;color:#B3261E;font-size:13.5px;border:1px solid #F3C4C1}
+.form__err.is-on{display:block}
+.form__hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none}
+.btn__label--sending{display:none}
+.btn.is-sending{opacity:.7;pointer-events:none}
+.btn.is-sending .btn__label{display:none}
+.btn.is-sending .btn__label--sending{display:inline}
+.btn.is-sending .arw{display:none}
 
 /* ---------- Map ---------- */
 .map{position:relative;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--paper-2)}
